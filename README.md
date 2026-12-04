@@ -15,7 +15,7 @@ I shipped **page management**: a block builder, a page builder, and the rest of 
 
 I work with coding agents every day. Right now that is Cursor, on skills and workflows I maintain myself. I pay attention to how much context those runs use, because a sloppy agent is slow and expensive.
 
-Public surface of that product: [pro.tiketti.fi](https://pro.tiketti.fi/). The dashboard and APIs are private.
+Public surface of that product: pro.tiketti.fi. The dashboard and APIs are private.
 
 ## Loop.tv CMS (2021–2024)
 
