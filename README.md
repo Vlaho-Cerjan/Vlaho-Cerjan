@@ -30,4 +30,3 @@ I do not treat an agent as a chat window. I write the skills, MCP servers, and c
 ## Links
 
 - [LinkedIn](https://www.linkedin.com/in/vlaho-cerjan)
-- [TikettiPro](https://pro.tiketti.fi/)
